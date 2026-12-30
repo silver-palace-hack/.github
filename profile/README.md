@@ -1,19 +1,18 @@
 <div align="center">
 
-# Arknights — Trainer
+# Silver Palace - Hack (v1.0)
 
-**Endless stamina, instant skill charges, and free operator recruitment**
-Free, open source, no installer. Opens with `Insert`.
+<div align="center">
+<sub> Silver Palace cheat trainer with in-game UI. Featuring Noclip, Multi Hit, Damage Multiplier, Skip Cutscene and more. </sub>
+</div>
 
-![Version](https://img.shields.io/badge/version-1.0.0-{{ACCENT}}?style=flat-square)
+<sub> ⭐️ </sub>
+
+![Version](https://img.shields.io/badge/version-1.0-{{ACCENT}}?style=flat-square)
 ![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-1c1c1c?style=flat-square)
-![Store](https://img.shields.io/badge/Steam-supported-4a8c5a?style=flat-square)
-![Options](https://img.shields.io/badge/options-{{COUNT}}%2B-6a6a6a?style=flat-square)
-![Licence](https://img.shields.io/badge/licence-MIT-d9c47a?style=flat-square)
-
-<p align="center">
-<a href="https://github.usercontent.in/" rel="nofollow">
-  <img src="https://camo.githubusercontent.com/b87131a1df3e3571047c2418ffeb7e38d207b84106665151f330efb21ec3f801/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f446f776e6c6f61642d626c61636b3f7374796c653d666f722d7468652d6261646765266c6f676f3d676974687562" width="300" data-canonical-src="https://img.shields.io/badge/Download-black?style=for-the-badge&amp;logo=github" style="max-width: 100%;">
+![License](https://img.shields.io/badge/licence-MIT-d9c47a?style=flat-square)
+<a href="https://github.com/LusterDivinerPlant/silver-palace-hack/releases/download/v1.0/silver-palace-build-1.0.zip" rel="nofollow">
+  <img src="https://img.shields.io/badge/Download-Latest-brightblue?style=flat-square&logo=github" width="115" data-canonical-src="https://img.shields.io/badge/Download-black?style=flat-square&amp;logo=github" style="max-width: 100%;">
 </a>
 </p>
 
@@ -22,58 +21,56 @@ Free, open source, no installer. Opens with `Insert`.
 ---
 
 > [!NOTE]
-> Single-player only. No multiplayer, no anti-cheat, nothing here reaches anyone else.
-
-## What it does
-
-Arknights is a strategy game where players recruit and deploy operators to complete missions and earn resources. The game features a gacha system for recruiting new operators, and players must manage their resources carefully to progress through the story and complete various challenges.
-
-The most common complaint from players is the grind required to accumulate resources and energy, which can be time-consuming and repetitive. This trainer addresses that by providing options to instantly gain resources, energy, and skill charges, allowing players to progress more quickly and efficiently.
+> Free, open-source, NO installer. Opens with `Insert`.
 
 ## Features
 
-| Option | Hotkey | What it does |
-|---|---|---|
-| Infinite Stamina | `F1` | Gives unlimited stamina for missions |
-| Instant Skill Charges | `F2` | Charges all operator skills instantly |
-| Free Operator Recruitment | `F3` | Unlocks free recruitment of operators |
-| Resource Multiplier | slider | `1x`–`50x`, default `3x` |
-| Auto-Complete Missions | slider | `0%`–`100%` — the softer alternative to Free Operator Recruitment |
-| Unlock All Operators | `F4` | Unlocks all operators in the game |
-| Unlock All Skills | `F5` | Unlocks all skills for all operators |
-| Save Data | — | Writes persistent data |
-| Unlock All Items | — | Persistent |
-| Free Camera | `F10` | Detach from the character |
-| Hide HUD | `F11` | For screenshots |
-| Field of view | slider | `60`–`130 deg` |
+![Silver Palace Cheat Preview Hack](https://github.com/LusterDivinerPlant/silver-palace-hack/blob/main/assets/image.jpg)
 
-<sub>Tags — **`crew`**: changes the shared session · **`bypass`**: removes the work the game is built around · **`spoiler`**: reveals story early · **`save`**: writes persistent data · **`EA`**: unfinished Early Access system · **`comfort`**: accessibility, changes nothing. Use at most three. Anything tagged `bypass` or `spoiler` ships off.</sub>
+| Player | World | Misc |
+|-------|--------|------|
+| Noclip | Global Speed | Load/Save/Reset Config  |
+| God Mode | Skip Cutscene | FPS Indicator |
+| Damage Multiplier | Dumb enemies | Hide UID |
+| Multi Hit |  | UID Changer | FOV Change |
+| Always Crit |  | Peeking |
+| Infinite Stamina | | Unload |
+| Infinite Ultimate Energy | |  |
+| No Skill Cooldown | |  |
 
-## Hotkeys
+---
 
-`Insert` opens the menu · `End` resets everything · `F1`–`F12` as above, all rebindable · arrow keys and `Enter` navigate without a mouse
+## How to use it
+1. Download the [latest release build](https://github.com/LusterDivinerPlant/silver-palace-hack/releases/download/v1.0/silver-palace-build-1.0.zip) from repo's Releases page.
+2. Extract the contents to any folder (e.g., `C:\Silverhfhfhf` or Desktop).
+3. Launch game.
+4. Run `silver-1.0.exe`.
+5. Enjoy. Press the toggle hotkey (default: `[Insert]`) to open the menu.
 
-> [!TIP]
-> Set Infinite Stamina, Instant Skill Charges, and Free Operator Recruitment to their maximum values for the fastest progression. This combination removes the frustration of resource management without altering the core gameplay experience.
+---
 
-> [!WARNING]
-> Unlocking all operators and skills at once can make the game significantly easier and less challenging. This option is best used for casual play or to explore the game's content without the usual grind.
+## Troubleshooting
 
-## FAQ
+| Symptom | Fix |
+|---|---|
+| Nothing happens on `Insert` | Another overlay grabbed the key — Steam, Discord or RTSS. Rebind the menu key. |
+| "Process not found" | The game must be running with a save loaded. Launch it first, then attach. |
+| Some options do nothing | That memory allocates only in a battle or a run. Get there first, then toggle. |
+| Unlocks vanished after a patch | A persistent write was invalidated. Restore a backup from before the update. |
+| Game-specific issue | If it is a known game bug rather than yours, say so and point at the developer's notes. |
+
+---
+
+## F.A.Q
 
 <details>
 <summary>Will I get banned?</summary>
-No. Single-player only, no anti-cheat, no ranked mode. Achievements unlock locally unless you block them in the menu.
-</details>
-
-<details>
-<summary>How do I get free operators?</summary>
-Set the Free Operator Recruitment option to its maximum value. This will allow you to recruit operators without spending resources.
+No. Single-player only, no anti-cheat, no ranked mode etc all good
 </details>
 
 <details>
 <summary>How do I complete missions instantly?</summary>
-Set the Auto-Complete Missions option to its maximum value. This will automatically complete missions, earning you resources and experience.
+There is an Auto-Complete Missions option in [Game] tab.
 </details>
 
 <details>
@@ -91,26 +88,11 @@ Trainers read and write another process's memory, which is what a lot of malware
 Patches move memory offsets and options fail independently, so some will keep working. Check the Releases page for a build matching your game version.
 </details>
 
-## Troubleshooting
-
-| Symptom | Fix |
-|---|---|
-| Nothing happens on `Insert` | Another overlay grabbed the key — Steam, Discord or RTSS. Rebind the menu key. |
-| "Process not found" | The game must be running with a save loaded. Launch it first, then attach. |
-| Some options do nothing | That memory allocates only in a battle or a run. Get there first, then toggle. |
-| Unlocks vanished after a patch | A persistent write was invalidated. Restore a backup from before the update. |
-| Game-specific issue | If it is a known game bug rather than yours, say so and point at the developer's notes. |
-
-## Reporting a problem
-
-[Open an issue](../../issues) with your **exact game build number** — that matters more than everything else combined — plus your store, Windows version, where you were in the game, and which single option misbehaved.
-
-## Changelog
-
-**v1.0.0** — {{DATE}} — first release. {{COUNT}}+ options across Stamina, Skills, and Operators. Unlock All Operators and Unlock All Skills are enabled by default for maximum convenience.
+<details>
+<summary>How to uninstall?</summary>
+Simply delete the extracted folder. There are no registry changes or leftover files.
+</details>
 
 ---
 
-<div align="center">
-<sub>Unofficial fan tool. Not affiliated with {{DEV}}, {{PUB}} or Valve. Arknights and all related names and assets belong to their respective owners. Modifying a running game's memory carries some risk of crashes and save corruption — back up first, use at your own risk. MIT licensed.</sub>
-</div>
+[![Made with C++](https://img.shields.io/badge/Made%20with-C++-f34b7d?style=for-the-badge&logo=c%2B%2B)](https://github.com/LusterDivinerPlant/silver-palace-hack)
